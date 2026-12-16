@@ -1,8 +1,26 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "be.agv.maintenance",
-    "sha256_cert_fingerprints": ["5C:26:19:FE:9E:DC:9C:68:E6:F1:64:CA:E1:8D:15:94:87:7D:C3:A3:DA:DF:00:B9:99:6A:E8:BC:79:1F:91:53"]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "be.agv.maintenance",
+      "sha256_cert_fingerprints": [
+        "5C:26:19:FE:9E:DC:9C:68:E6:F1:64:CA:E1:8D:15:94:87:7D:C3:A3:DA:DF:00:B9:99:6A:E8:BC:79:1F:91:53"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "be.popote.app",
+      "sha256_cert_fingerprints": [
+        "C3:A1:BC:C8:E2:75:D2:B9:23:42:2F:C2:EE:F4:BE:60:9F:6B:7E:58:97:DD:8C:B6:61:13:38:AD:C9:A2:EC:64"
+      ]
+    }
   }
-}]
+]
